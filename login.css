@@ -1,0 +1,45 @@
+/* LOGIN */
+.login-body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #1b0f0a;
+}
+
+.login-box {
+  background: #2a150d;
+  padding: 30px;
+  width: 280px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+.login-box h2 {
+  color: orange;
+  margin-bottom: 20px;
+}
+
+.login-box input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+}
+
+.login-box button {
+  width: 100%;
+  padding: 10px;
+  border-radius: 20px;
+  border: none;
+  background: orange;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#error {
+  color: red;
+  margin-top: 10px;
+}

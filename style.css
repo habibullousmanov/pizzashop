@@ -1,0 +1,91 @@
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 50px;
+  background: #1a0d05;
+}
+
+.hero-left {
+  color: white;
+  width: 45%;
+}
+
+.hero-right {
+  position: relative;
+  width: 45%;
+  height: 400px;
+}
+
+.hero-right img {
+  position: absolute;
+  width: 120px;
+}
+
+.pizza {
+  width: 400px !important;
+ margin-bottom: 40px;
+}
+
+.hero img {
+  width: 420px;
+  filter: drop-shadow(0 30px 60px rgba(0,0,0,0.6));
+}
+
+.hero {
+  min-height: 100vh;
+  padding: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background:
+    radial-gradient(circle at 70% 40%, rgba(255,120,0,0.9), transparent 45%),
+    radial-gradient(circle at 30% 60%, rgba(255,80,0,0.6), transparent 50%),
+    linear-gradient(135deg, #1a0c05, #0f0602);
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: radial-gradient(
+    circle at right,
+    #ff6a00 0%,
+    #ff3c00 30%,
+    #2b1406 60%,
+    #140900 100%
+  );
+}
+.btn {
+  background: linear-gradient(135deg, #ff7a18, #ff3d00);
+  color: #fff;
+  padding: 14px 32px;
+  border-radius: 30px;
+  border: none;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 10px 30px rgba(255, 90, 0, 0.45);
+  transition: all 0.3s ease;
+}
+
+/* hover */
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 18px 40px rgb
+ }
+ .hero-left h1 {
+  font-size: 56px;
+  font-weight: 800;
+  color: #fff;
+  line-height: 1.1;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.desc {
+  margin-top: 20px;
+  max-width: 420px;
+  color: #d3c5bb;
+  font-size: 20px;
+  line-height: 1.6;
+}
